@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>يعقوب | احجز عرضاً توضيحياً لنظام العمليات الميدانية</title>
+<meta name="description" content="نظام يعقوب لإدارة العملاء والزيارات والمعاينات والمواعيد والأعطال وعروض الأسعار لمهندسي الشبكات والبنية التحتية والتيار الخفيف — من أول مكالمة العميل حتى قراره، في مكان واحد.">
+<meta name="theme-color" content="#071a2e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#071a2e;--navy2:#0b2745;--orange:#f26022;--orange2:#ff7a3c;--ink:#eaf2fa;--mut:#a9bfd4;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.05)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--navy);color:var(--ink);line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+.glow{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none}
+/* header */
+header{position:relative;z-index:3}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font-size:24px;line-height:1.1;display:block}
+.brand small{letter-spacing:3px;font-size:10px;color:var(--mut)}
+.navlinks{display:flex;gap:26px;font-weight:600;color:var(--mut)}
+.navlinks a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--orange2),var(--orange));color:#fff;font-weight:700;padding:13px 28px;border-radius:999px;border:0;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 12px 30px rgba(242,96,34,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none;color:var(--ink)}
+.btn.small{padding:10px 22px}
+/* hero */
+.hero{position:relative;padding:56px 0 84px;overflow:hidden;background:radial-gradient(900px 500px at 85% -10%,rgba(242,96,34,.22),transparent 60%),radial-gradient(800px 520px at 0% 110%,rgba(38,110,180,.35),transparent 60%),linear-gradient(180deg,var(--navy2),var(--navy))}
+.hero .glow1{width:420px;height:420px;background:rgba(242,96,34,.16);top:-160px;inset-inline-end:-120px}
+.hero .glow2{width:380px;height:380px;background:rgba(46,130,200,.18);bottom:-180px;inset-inline-start:-100px}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 16px;font-size:14px;font-weight:600;color:#ffd9c4}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--orange2);display:inline-block}
+h1{font-size:clamp(36px,5.4vw,62px);line-height:1.25;font-weight:700;margin:22px 0 18px}
+h1 em{font-style:normal;color:var(--orange2)}
+.lead{font-size:19px;color:var(--mut);max-width:560px}
+.lead b{color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-note{margin-top:18px;color:var(--mut);font-size:15px}
+/* mock panel (illustration, not a live screenshot) */
+.panel{position:relative;background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:26px;padding:24px;backdrop-filter:blur(6px);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.panel h3{font-size:17px;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center}
+.panel h3 span{font-size:12px;color:#ffd9c4;background:rgba(242,96,34,.18);border:1px solid rgba(242,96,34,.4);padding:3px 12px;border-radius:999px}
+.row{display:flex;align-items:center;gap:12px;background:rgba(7,26,46,.55);border:1px solid var(--line);border-radius:16px;padding:13px 16px;margin-bottom:11px}
+.row .ic{width:40px;height:40px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(242,96,34,.16);font-size:19px}
+.row b{display:block;font-size:15px;line-height:1.4}
+.row small{color:var(--mut);font-size:13px}
+.row .st{margin-inline-start:auto;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;white-space:nowrap}
+.st.ok{background:rgba(46,204,143,.15);color:#5ee0ae}
+.st.wait{background:rgba(255,190,80,.15);color:#ffce7a}
+.st.new{background:rgba(90,170,255,.16);color:#93c9ff}
+.panel .foot{display:flex;gap:10px;margin-top:16px}
+.panel .foot div{flex:1;text-align:center;background:rgba(7,26,46,.55);border:1px solid var(--line);border-radius:14px;padding:10px 4px}
+.panel .foot b{display:block;font-size:19px;color:var(--orange2)}
+.panel .foot small{color:var(--mut);font-size:12px}
+/* sections */
+section{padding:78px 0;position:relative}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head .eyebrow{margin-bottom:16px}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.35}
+h2 em{font-style:normal;color:var(--orange2)}
+.sec-head p{color:var(--mut);font-size:17px;margin-top:12px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 22px;transition:transform .25s,border-color .25s}
+.feat:hover{transform:translateY(-5px);border-color:rgba(242,96,34,.55)}
+.feat .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:25px;background:linear-gradient(140deg,rgba(242,96,34,.28),rgba(242,96,34,.08));margin-bottom:16px}
+.feat h3{font-size:19px;margin-bottom:8px}
+.feat p{color:var(--mut);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:linear-gradient(170deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:30px 26px;position:relative}
+.step i{font-style:normal;font-size:15px;font-weight:700;color:#fff;background:linear-gradient(135deg,var(--orange2),var(--orange));width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin-bottom:18px;box-shadow:0 10px 24px rgba(242,96,34,.4)}
+.step h3{font-size:20px;margin-bottom:8px}
+.step p{color:var(--mut);font-size:15px}
+.band{background:linear-gradient(135deg,#0d2c4e,#081f38);border:1px solid var(--line);border-radius:30px;padding:52px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;position:relative;overflow:hidden}
+.band:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:rgba(242,96,34,.18);filter:blur(80px);top:-140px;inset-inline-end:-80px}
+.band>*{position:relative;z-index:1}
+.band p{color:var(--mut);font-size:17px;margin-top:14px}
+.checks{list-style:none;padding:0;display:grid;gap:14px}
+.checks li{display:flex;gap:12px;align-items:flex-start;background:rgba(7,26,46,.5);border:1px solid var(--line);border-radius:16px;padding:15px 18px;font-weight:600}
+.checks li span{color:#5ee0ae;font-weight:700}
+/* booking */
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.book-side p{color:var(--mut);font-size:17px;margin:14px 0 26px}
+.contact-line{display:flex;align-items:center;gap:14px;border:1px solid var(--line);background:var(--card);border-radius:18px;padding:16px 20px;margin-bottom:14px;font-weight:600}
+.contact-line .ic{width:44px;height:44px;flex:none;border-radius:14px;display:grid;place-items:center;background:rgba(46,204,143,.15);font-size:21px}
+.contact-line small{display:block;color:var(--mut);font-weight:400;font-size:13px}
+form{background:linear-gradient(170deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+form h3{font-size:23px;margin-bottom:6px}
+form>p{color:var(--mut);font-size:15px;margin-bottom:22px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:16px}
+input,select,textarea{width:100%;margin-top:8px;background:rgba(7,26,46,.65);border:1px solid var(--line);border-radius:14px;color:var(--ink);padding:13px 16px;font:inherit;font-size:15px}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(242,96,34,.65);border-color:transparent}
+select option{color:#0b2745}
+form .btn{width:100%;justify-content:center;font-size:17px;padding:16px}
+form small{display:block;text-align:center;color:var(--mut);margin-top:14px;font-size:13px}
+footer{border-top:1px solid var(--line);padding:34px 0 90px;color:var(--mut)}
+.foot-in{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between}
+.foot-links{display:flex;gap:24px;font-weight:600}
+.foot-links a:hover{color:#fff}
+.float{position:fixed;bottom:20px;inset-inline-start:20px;z-index:9;background:#22c15e;color:#fff;font-weight:700;padding:13px 24px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.reveal{transition:opacity .7s ease,transform .7s ease}
+.reveal{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:960px){.feats{grid-template-columns:repeat(2,1fr)}.hero-grid,.band,.book-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.navlinks{display:none}}
+@media(max-width:560px){.feats{grid-template-columns:1fr}.pair{grid-template-columns:1fr}.band{padding:34px 24px}form{padding:26px 20px}section{padding:56px 0}.hero{padding:36px 0 60px}.actions .btn{flex:1;justify-content:center;padding:13px 12px;font-size:15px;white-space:nowrap}.brand b{font-size:20px}.btn.small{padding:9px 16px;font-size:14px;white-space:nowrap}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="glow glow1"></div><div class="glow glow2"></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="يعقوب — Yaqoub System">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><g stroke="#f65a1d" stroke-width="2" fill="none"><path d="M24 5L41 15V33L24 43L7 33V15Z M24 5V43 M7 15L41 33 M41 15L7 33 M7 15L24 24L41 15 M7 33L24 24L41 33"/></g><g fill="#f65a1d"><circle cx="24" cy="5" r="3.5"/><circle cx="41" cy="15" r="3.5"/><circle cx="41" cy="33" r="3.5"/><circle cx="24" cy="43" r="3.5"/><circle cx="7" cy="33" r="3.5"/><circle cx="7" cy="15" r="3.5"/><circle cx="24" cy="24" r="3.5"/></g></svg>
+      <span><b>يعقوب</b><small dir="ltr">YAQOUB SYSTEM</small></span>
+    </a>
+    <nav class="navlinks">
+      <a href="#features">المميزات</a>
+      <a href="#how">كيف يشتغل؟</a>
+      <a href="index.html">بورتفوليو نادر</a>
+    </nav>
+    <a class="btn small" href="#book">احجز عرضاً توضيحياً</a>
+  </div></header>
+
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i> نظام عمليات ميدانية وCRM</span>
+      <h1>عملاؤك وزياراتك وأعطالك، <em>من أول مكالمة حتى القرار</em> في مكان واحد</h1>
+      <p class="lead">يربط يعقوب شغلك الميداني كله بمنصة واحدة: <b>العملاء والمواقع، الزيارات والمعاينات، المواعيد والتذكيرات، الأعطال وأسبابها الجذرية، وعروض الأسعار</b> — من غير ملفات متفرقة ولا متابعة من الذاكرة.</p>
+      <p class="hero-note">نرتب معك عرضاً قصيراً على طبيعة شغلك، ونجيب عن أسئلتك قبل أي التزام.</p>
+      <div class="actions">
+        <a class="btn" href="#book">احجز عرضاً توضيحياً مجانياً</a>
+        <a class="btn ghost" href="#features">شوف المميزات</a>
+      </div>
+    </div>
+
+    <div class="panel" aria-hidden="true">
+      <h3>يومك الميداني <span>متابعة لحظية</span></h3>
+      <div class="row"><span class="ic">📍</span><div><b>معاينة موقع عميل جديد</b><small>شبكات وكاميرات — الرياض</small></div><span class="st new">اليوم</span></div>
+      <div class="row"><span class="ic">🛠️</span><div><b>عطل متكرر في فرع</b><small>السبب الجذري موثّق من الزيارة السابقة</small></div><span class="st wait">قيد المتابعة</span></div>
+      <div class="row"><span class="ic">🧾</span><div><b>عرض سعر أُرسل للعميل</b><small>بنود توريد وتركيب — بانتظار القرار</small></div><span class="st wait">بانتظار تعميد</span></div>
+      <div class="row"><span class="ic">✅</span><div><b>زيارة صيانة اكتملت</b><small>صور وملاحظات فحص محفوظة في ملف العميل</small></div><span class="st ok">تمت</span></div>
+      <div class="foot">
+        <div><b>عملاء</b><small>ملف وموقع لكل عميل</small></div>
+        <div><b>مواعيد</b><small>تذكير قبل الميعاد</small></div>
+        <div><b>تقارير</b><small>وتصدير Excel</small></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+<section id="features"><div class="wrap">
+  <div class="sec-head reveal">
+    <span class="eyebrow"><i></i> المميزات</span>
+    <h2>كل ما يحتاجه <em>الشغل الميداني</em></h2>
+    <p>مميزات حقيقية مبنية من قلب الشغل اليومي لمهندس شبكات وبنية تحتية وتيار خفيف، لا وعود مستقبلية.</p>
+  </div>
+  <div class="feats">
+    <article class="feat reveal"><div class="ic">👥</div><h3>العملاء والمواقع</h3><p>ملف لكل عميل: أرقام التواصل والمدينة ورابط الموقع والرقم الضريبي وتعليمات الدخول، من غير تكرار.</p></article>
+    <article class="feat reveal"><div class="ic">📍</div><h3>الزيارات والمعاينات</h3><p>تسجيل زيارة تمت أو معاينة قادمة بنوعها وسببها وملاحظات الفحص وصور من الموقع.</p></article>
+    <article class="feat reveal"><div class="ic">⏰</div><h3>المواعيد والتنبيهات</h3><p>مواعيد تركيب وصيانة وتنبيه قبل الميعاد، ومتابعة المواعيد الفائتة والمتأخرة.</p></article>
+    <article class="feat reveal"><div class="ic">🛠️</div><h3>الأعطال وجذر المشكلة</h3><p>وصف العطل كما قاله العميل، وما تم لحله، وسبب عدم الحل — حتى لا يتكرر نفس العطل.</p></article>
+    <article class="feat reveal"><div class="ic">🧾</div><h3>عروض الأسعار</h3><p>بنود توريد وأسعار وتسجيل إرسال العرض وقرار العميل: تعميد أو رفض أو انتظار.</p></article>
+    <article class="feat reveal"><div class="ic">📊</div><h3>تقارير وتصدير Excel</h3><p>إجمالي الزيارات وأكثر العملاء زيارات وأكثر المشاكل تكراراً، وتصدير ملف Excel جاهز.</p></article>
+    <article class="feat reveal"><div class="ic">🎙️</div><h3>المساعد الصوتي Lily</h3><p>اسأل بصوتك: «مواعيدي بكرة؟» أو «إيه الأعطال المفتوحة؟» وتلخيص الأسبوع من بياناتك.</p></article>
+    <article class="feat reveal"><div class="ic">📱</div><h3>يعمل من الموبايل</h3><p>واجهة عربية سريعة، تحديد موقع العميل، إشعارات، وحفظ ومزامنة عبر Supabase مع صلاحيات مستخدمين.</p></article>
+  </div>
+</div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal">
+    <span class="eyebrow"><i></i> كيف يشتغل؟</span>
+    <h2>من المعاينة <em>إلى القرار</em></h2>
+  </div>
+  <div class="steps">
+    <article class="step reveal"><i>١</i><h3>سجّل وحدّد</h3><p>ملف العميل وموقعه وتعليمات الدخول، ثم حدّد المعاينة أو الزيارة مع تنبيه قبل الميعاد.</p></article>
+    <article class="step reveal"><i>٢</i><h3>وثّق من الموقع</h3><p>ملاحظات الفحص والصور ووصف الأعطال وأسبابها الجذرية، محفوظة في ملف العميل لا في المحادثات.</p></article>
+    <article class="step reveal"><i>٣</i><h3>اعرض وتابِع</h3><p>عرض سعر ببنود واضحة، ومتابعة قرار العميل حتى التعميد أو الرفض، ثم التنفيذ والصيانة.</p></article>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="band reveal">
+    <div>
+      <span class="eyebrow"><i></i> فرق ومواقع متعددة</span>
+      <h2 style="margin-top:16px">مهما كبر شغلك، <em>الصورة كاملة</em> من مكان واحد</h2>
+      <p>عملاء في أكثر من مدينة وزيارات وأعطال ومواعيد متداخلة؟ كل عميل بملفه وموقعه وتاريخ زياراته وأعطاله، وانت شايف يومك وأسبوعك كله من لوحة واحدة.</p>
+    </div>
+    <ul class="checks">
+      <li><span>✓</span> ملف وموقع وتاريخ كامل لكل عميل</li>
+      <li><span>✓</span> تنبيهات بالمواعيد والمتأخرات قبل أن تضيع</li>
+      <li><span>✓</span> أعطال موثّقة بأسبابها فلا تتكرر</li>
+      <li><span>✓</span> تقارير وتصدير Excel للإدارة</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap book-grid">
+  <div class="book-side reveal">
+    <span class="eyebrow"><i></i> احجز عرضك</span>
+    <h2 style="margin-top:16px">جاهز تريح فريقك من <em>متابعة الشغل الميداني؟</em></h2>
+    <p>املأ البيانات وسيفتح واتساب برسالة جاهزة، وسنرد عليك بعرض يناسب طبيعة شغلك وحجم فريقك. أو راسلنا مباشرة:</p>
+    <a class="contact-line" href="https://wa.me/966568063384" target="_blank" rel="noopener"><span class="ic">💬</span><span>واتساب<small>رد سريع على أسئلتك وحجز العرض</small></span></a>
+    <a class="contact-line" href="tel:+966553588105"><span class="ic">📞</span><span dir="ltr">055 358 8105<small dir="rtl">اتصال مباشر — الرياض</small></span></a>
+    <a class="contact-line" href="index.html"><span class="ic">👤</span><span>بورتفوليو نادر السيد<small>مهندس شبكات يبني برمجيات وأنظمة ذكية</small></span></a>
+  </div>
+
+  <form id="book-form" class="reveal">
+    <h3>احجز عرضاً توضيحياً مجانياً</h3>
+    <p>عرض قصير على طبيعة شغلك، من غير أي التزام.</p>
+    <div class="pair">
+      <label>الاسم<input name="name" required autocomplete="name" placeholder="اسمك أو اسم الشركة"></label>
+      <label>المدينة<input name="city" value="الرياض" autocomplete="address-level2"></label>
+    </div>
+    <label>طبيعة الشغل
+      <select name="type">
+        <option>شركة مقاولات / تيار خفيف</option>
+        <option>مهندس أو فريق ميداني</option>
+        <option>شركة IT ودعم فني</option>
+        <option>أخرى</option>
+      </select>
+    </label>
+    <label>إيه أكثر حاجة محتاج تنظمها؟
+      <textarea name="details" rows="4" placeholder="عملاء، زيارات، أعطال، عروض أسعار..."></textarea>
+    </label>
+    <button class="btn" type="submit">احجز العرض عبر واتساب</button>
+    <small>يفتح الزر محادثة واتساب برسالة جاهزة لمراجعتها وإرسالها.</small>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap foot-in">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 48 48" aria-hidden="true" style="width:36px;height:36px"><g stroke="#f65a1d" stroke-width="2" fill="none"><path d="M24 5L41 15V33L24 43L7 33V15Z M24 5V43 M7 15L41 33 M41 15L7 33 M7 15L24 24L41 15 M7 33L24 24L41 33"/></g><g fill="#f65a1d"><circle cx="24" cy="5" r="3.5"/><circle cx="41" cy="15" r="3.5"/><circle cx="41" cy="33" r="3.5"/><circle cx="24" cy="43" r="3.5"/><circle cx="7" cy="33" r="3.5"/><circle cx="7" cy="15" r="3.5"/><circle cx="24" cy="24" r="3.5"/></g></svg>
+    <span><b style="font-size:20px">يعقوب</b><small dir="ltr">YAQOUB SYSTEM</small></span>
+  </a>
+  <nav class="foot-links">
+    <a href="#features">المميزات</a>
+    <a href="#book">احجز عرضاً</a>
+    <a href="index.html">بورتفوليو نادر</a>
+  </nav>
+  <span>© يعقوب — نظام عمليات ميدانية من نادر السيد · الرياض</span>
+</div></footer>
+
+<a class="float" href="https://wa.me/966568063384" target="_blank" rel="noopener">واتساب</a>
+
+<script>
+document.querySelector('#book-form').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=new FormData(e.target);
+  var msg=['طلب حجز عرض توضيحي لنظام يعقوب',
+    'الاسم: '+(f.get('name')||'—'),
+    'المدينة: '+(f.get('city')||'—'),
+    'طبيعة الشغل: '+f.get('type'),
+    'محتاج أنظم: '+(f.get('details')||'—')].join('\n');
+  location.href='https://wa.me/966568063384?text='+encodeURIComponent(msg);
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>
